@@ -18,7 +18,6 @@ OSINT-X is a powerful, all-in-one Open Source Intelligence framework optimized f
 - [Usage Examples](#-usage-examples)
 - [Command Line Options](#-command-line-options)
 - [Report Formats](#-report-formats)
-- [Screenshots](#-screenshots)
 - [Requirements](#-requirements)
 - [Disclaimer](#-disclaimer)
 - [Contributing](#-contributing)
