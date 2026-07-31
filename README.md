@@ -46,7 +46,7 @@ OSINT-X is a powerful, all-in-one Open Source Intelligence framework optimized f
 - **Rate Limiting**: Respectful web scraping with automatic throttling
 
 ### 📱 Termux Optimization
-- **Single File**: Everything in one `osint_x.py` file
+- **Single File**: Everything in one `main.py` file
 - **Lightweight**: Under 200MB memory usage
 - **No Heavy Dependencies**: No Pillow, lxml, matplotlib, or GUI frameworks
 - **ARM Compatible**: Works perfectly on Android ARM architecture
@@ -68,10 +68,10 @@ pkg install dnsutils whois traceroute
 pip install requests beautifulsoup4 dnspython python-whois colorama
 
 # 4. Download OSINT-X
-curl -O https://raw.githubusercontent.com/KAKUDEV-Anon/OSINT-X/main/osint_x.py
+curl -O https://raw.githubusercontent.com/KAKUDEV-Anon/OSINT-X/main/main.py
 
 # 5. Make executable (optional)
-chmod +x osint_x.py
+chmod +x main.py
 ```
 
 Linux Installation
@@ -85,7 +85,7 @@ sudo apt-get install python3 python3-pip dnsutils whois traceroute
 pip3 install requests beautifulsoup4 dnspython python-whois colorama
 
 # Download OSINT-X
-wget https://raw.githubusercontent.com/KAKUDEV-Anon/OSINT-X/main/osint_x.py
+wget https://raw.githubusercontent.com/KAKUDEV-Anon/OSINT-X/main/main.py
 ```
 
 Windows Installation
@@ -95,7 +95,7 @@ Windows Installation
 # Then install required packages
 pip install requests beautifulsoup4 dnspython python-whois colorama
 
-# Download osint_x.py from the repository
+# Download main.py from the repository
 ```
 
 🚀 Quick Start
@@ -103,7 +103,7 @@ pip install requests beautifulsoup4 dnspython python-whois colorama
 Interactive Menu (Recommended)
 
 ```bash
-python osint_x.py
+python main.py
 ```
 
 This launches the interactive menu with 14 options:
@@ -133,19 +133,19 @@ Command Line Mode
 
 ```bash
 # Email investigation
-python osint_x.py -t "john.doe@email.com" -m email --deep
+python main.py -t "john.doe@email.com" -m email --deep
 
 # Domain reconnaissance
-python osint_x.py -t "example.com" -m domain --all
+python main.py -t "example.com" -m domain --all
 
 # Username search
-python osint_x.py -t "johndoe" -m username
+python main.py -t "johndoe" -m username
 
 # Geolocation
-python osint_x.py -t "192.168.1.1" -m geo
+python main.py -t "192.168.1.1" -m geo
 
 # Generate HTML report
-python osint_x.py -t "example.com" -m domain --report html
+python main.py -t "example.com" -m domain --report html
 ```
 
 📦 Modules
@@ -216,7 +216,7 @@ python osint_x.py -t "example.com" -m domain --report html
 Example 1: Investigating an Email Address
 
 ```bash
-python osint_x.py -t "john.doe@gmail.com" -m email --deep
+python main.py -t "john.doe@gmail.com" -m email --deep
 ```
 
 Output:
@@ -239,7 +239,7 @@ Output:
 Example 2: Complete Domain Reconnaissance
 
 ```bash
-python osint_x.py -t "example.com" -m domain --all --report html
+python main.py -t "example.com" -m domain --all --report html
 ```
 
 This performs:
@@ -261,13 +261,13 @@ echo "example.com" >> targets.csv
 echo "192.168.1.1" >> targets.csv
 
 # Process batch (coming soon)
-python osint_x.py -i targets.csv -m batch --report json
+python main.py -i targets.csv -m batch --report json
 ```
 
 🎛️ Command Line Options
 
 ```
-usage: osint_x.py [-h] [-t TARGET] [-m {email,domain,username,geo,all}]
+usage: main.py [-h] [-t TARGET] [-m {email,domain,username,geo,all}]
                   [--deep] [--all] [--report {terminal,json,html,csv,txt}]
                   [--graph] [--map] [--ai-summary] [-i INPUT] [--clear-cache]
 
